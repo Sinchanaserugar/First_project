@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FESTOPIA</title>
+    <style>
+       
+     * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+     }
+
+
+/* Navigation Bar Styles */
+.navbar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #290232;
+    /*padding: 10px 30px;*/
+    position: fixed;
+    top: 0;
+    margin-left:0;
+    width: 100%;
+    z-index: 1000;
+}
+.nav img{
+    height:50px;
+    width:50px;
+}
+
+.navbar-left {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    margin-right: 15px; /* Space between logo and heading */
+}
+
+.navbar h1 {
+    font-size: 1.8em;
+    color: #e6d4a6;
+    margin: 0; /* Remove extra margin */
+}
+
+.navbar nav {
+    display: flex;
+    gap: 40px;
+    font-size:1.5em;
+}
+
+.navbar a {
+    color: #f5e4c3;
+    text-decoration: none;
+    padding: 15px 15px;
+    transition: background-color 0.3s ease;
+}
+
+.navbar a:hover {
+    background-color: #b91372;
+    border-radius: 5px;
+}
+.page2{
+    margin: 0;
+    display: flex;
+   justify-content: center;
+    align-items: center;
+   height: 100vh;
+            background-color: #306f72;
+            overflow: hidden;
+    font-family:'Freckle Face', cursive;
+}
+
+body {
+   
+    background-color: #1b7a80;
+    color: white;
+    text-align: center;
+    font-size:25px;
+   /* padding: 50px;*/
+    margin:0;
+    display:block;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 100px auto 0;
+    padding: 20px;
+    background-color: #246f78;
+    border-radius: 10px;
+    border: rgb(198, 240, 248) 2px solid;
+    box-shadow: 
+    0 0 10px rgba(0, 123, 255, 0.8), 
+    0 0 20px rgba(0, 123, 255, 0.5), 
+    0 4px 30px rgba(0, 123, 255, 0.3);
+}
+
+.text-content {
+    flex: 1;
+    padding: 20px;
+}
+
+.image-content {
+    flex: 1;
+    padding: 20px;
+    
+}
+
+.image-content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+h1 {
+    font-size: 60px;
+    font-weight: bold;
+    color: #ffd700;
+}
+
+h2 {
+    font-size: 50px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+p {
+    font-size:20px;
+    margin: 10px 0;
+}
+
+/* Register container with diagonal strip */
+.register-container {
+    position: relative;
+    height: 80px;
+    width:100vw;
+    background-color: yellow;
+    border:3px solid black;
+    overflow: hidden;
+    transform-origin: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px; /* Keep the strip below content */
+    z-index: 1;
+    display:block; 
+    /* Make sure it stays below other content */
+}
+.register-now {
+            display: inline-block;
+            background-color: yellow;
+            color: black;
+            padding: 15px 30px;
+            font-size: 50px;
+            font-weight:bolder;
+            text-decoration: none;
+            position: absolute;
+            white-space: nowrap; /* Prevent text wrapping */
+            animation: move-horizontal 5s linear infinite; 
+            font-family:'Freckle Face', cursive;/* Updated animation */
+            
+        }
+        body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #306f72; 
+    overflow: hidden;
+    display:block;
+    font-family:'Freckle Face', cursive;/* Background color similar to image */
+}
+
+.stage {
+            position: relative;
+            width: 60%;
+            height: 400px; /* Transparent */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            
+        }
+        .text {
+            position: relative;
+            z-index: 2;
+            background-color: linear-gradient(90deg, #00b09b, #96c93d);
+
+            font-family: 'Freckle Face', cursive;
+            text-transform: uppercase;
+            font-size: 50px;
+        }
+        h1 {
+            margin: 0;
+            font-size: 4rem;
+            line-height: 1.1;
+        }
+        h1 span {
+            font-size: 2rem;
+        }
+        .spotlight {
+            position: absolute;
+            width: 80px;
+            height: 600px;
+            background: linear-gradient(to bottom, rgb(251, 251, 74), rgba(218, 218, 211, 0));
+            filter: blur(12px);
+            animation: glow 2s infinite alternate;
+        }
+        .left {
+            top: -280px;
+            left: 0;
+            transform: rotate(-45deg);
+            animation-delay: 0s;
+        }
+        .right {
+            top: -280px;
+            right: 0;
+            transform: rotate(45deg);
+            animation-delay: 1s;
+        }
+        .stage::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            width: 50%;
+            height: 50px;
+            background-color: #80392e; /* Stage color */
+            border-radius: 25px;
+            z-index: 1;
+        }
+        @keyframes glow {
+            0% {
+                opacity: 0.1;
+            }
+            100% {
+                opacity: 1;
+            }
+        }
+@keyframes move-horizontal{
+    0%
+    {
+       transform: translateX(-100%);
+    }
+    100%{
+        transform:translateX(100%);
+
+    }
+}
+        
+        
+
+/* Make sure the register container does not overlap the main content */
+.container + .register-container {
+    margin-top:70px; /* Adjust the spacing so it is clearly below the content */
+}
+  html, body {
+        height: 100%;
+        overflow-y: auto; /* Enables vertical scrolling for the entire page */
+        overflow-x: hidden; /* Prevents horizontal scrolling */
+    }  
+    .eventsmain{
+        max-width: 1200px;
+        margin: 100px auto 0 auto; /* Add margin-top to push content below the fixed navbar */
+        text-align: center;
+        color: #f5e4c3;
+    }
+
+.eventsmain h1 {
+    font-size:2em;
+    color: #e6d4a6;
+    margin-bottom: 30px 0 30px;
+}
+
+/* Event Grid Layout */
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 2fr); /* Two columns layout */
+    gap: 40px;
+}
+
+/* Event Card Styles */
+.event {
+    background-color: #1b1b1b;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align:center;
+    position: relative;
+    
+}
+
+.event:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px 10px rgba(231, 42, 202, 0.26); /* Add this glow effect */
+   
+}
+
+
+/* Image Styling */
+.event img {
+    width:80%;
+    height:50%;
+    border-radius:15px; /* Rounded corners for the image */
+    margin: 0 auto 20px auto;
+    display:block;
+   
+}
+
+/* Event Titles and Descriptions */
+.event h2 {
+    font-size: 2em;
+    color: #f5e4c3;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.event p {
+    font-size:20px;
+    color: #e6d4a6;
+    margin-bottom: 20px;
+    line-height: 1.6;
+    text-align:center;
+}
+
+/* Button Styling */
+.event button {
+    background-color: #b91372;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    font-size: 1.1em;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display:inline-block;
+}
+
+.event button:hover {
+    background-color: #6b0f1a;
+}
+.eventsdiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.eventsmain h1{
+    margin-bottom:100px;
+
+}
+    
+
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <div class="navbar-left">
+        <img src="Gemini_Generated_Image_akfm4takfm4takfm.jpg" alt="Festopia Logo"class="logo"> <!-- Add your logo image here -->
+        <h1>Festopia</h1>
+        </div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#sponsors">Sponsors</a>
+            <a href="#conclave">Conclave</a>
+            <a href="#events page">Events</a>
+            <a href="#about">About Us</a>
+        </nav>
+    </div>
+    
+    <div class="container">
+        <div class="text-content">
+            <h1>COMPETITIONS</h1>
+            <h2>FESTOPIA</h2>
+            <p>
+                The Competitions at Festopia,  have consistently been one of the biggest platforms in India for young artists in several colleges across the globe to showcase their talents.
+            </p>
+            <p>
+                Every member of the competitions community not only awaits cash prizes and breath-taking  opportunities to kickstart their journey but also a lifetime of memories and the thrills that they experience at Festopia.
+            </p>
+        </div>
+        <div class="image-content">
+            <img src="DALL·E 2024-10-23 20.18.59 - An abstract and vibrant image of a person wearing a colorful turban and a flowing robe adorned with floral patterns, playing an electric guitar. The b.webp" alt="Festopia Illustration">
+        </div>
+    </div>
+
+    <div class="register-container">
+        <a href="#" class="register-now">REGISTER NOW</a>
+        <a href="#" class="register-now">REGISTER NOW</a> <!-- Duplicate the text for seamless scrolling -->
+    </div>
+    
+    
+    
+    <div class="page2">
+    <div class="stage">
+        <div class="spotlight left"></div>
+        <div class="spotlight right"></div>
+        <div class="text">
+            <h1><span>IMAGINE A</span><br>STAGE<br><span>WHICH GETS YOU YOUR</span><br>DREAMS</h1>
+        </div>
+    </div>
+    </div>
+    <div class="eventsdiv">
+    <div class="eventsmain">
+        <h1>GENERES</h1>
+        <div class="events-grid">
+            <div class="event">
+                <h2>Art Events </h2>
+                <img src="art.jpg" alt="Art events">
+                <p>A heaven for art lovers and creators to showcase their talents! Join us in a realm where every masterpiece conveys a message and every artist expresses their unique vision.</p>
+                <button onclick="window.location.href='artpage.html'">View Events</button>
+            </div>
+            <div class="event">
+                <h2>Literary events</h2>
+                <img src="literary.jpg" alt="Literary">
+                <p> A sanctuary for literary enthusiasts and aspiring writers to share their stories! Join us in a world where every word weaves a narrative and every voice resonates with meaning.</p>
+                <button onclick=>View Events</button>
+            </div>
+            <div class="event">
+                <h2>Music Events</h2>
+                <img src="music.jpg" alt="music">
+                <p>Festopia is a vibrant celebration for music lovers and performers to shine! Join us in a world where every note creates an experience and every artist finds their rhythm.</p>
+                <button onclick="showEventDetails('music')">View Events</button>
+            </div>
+            <div class="event">
+                <h2>Dance Events</h2>
+                <img src="dance2.avif" alt="dance">
+                <p>Step into a world where every dance tells a story and every outfit makes a statement. Experience the rhythm and style at Festopia, where movement and fashion come alive.</p>
+                <button onclick="showEventDetails('dance')">View Events</button>
+            </div>
+            <div class="event">
+                <h2>Business events</h2>
+                <img src="business.jpg" alt="Business">
+                <p> Network with industry leaders and explore new possibilities at Festopia, where business meets creativity!
+
+                    .</p>
+                <button onclick="showEventDetails('business')">View Events</button>
+            </div>
+            <div class="event">
+                <h2>culnary events</h2>
+                <img src="culnary events.jpg" alt="culnary">
+                <p>Festopia is a delightful celebration for food lovers and culinary creators! Immerse yourself in a world of flavors where every dish tells a story!</p>
+                <button onclick="showEventDetails('culnary')">View Events</button>
+            </div>
+        </div>
+        </div>
+        </div>
+    
+      
+    
+
+    
+</body>
+
+    
+
+</html>
+
