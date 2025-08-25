@@ -1,39 +1,23 @@
-body {
-    font-family: 'Arial', sans-serif;
-    background-color: #f4f4f4;
-    margin: 0;
-    padding: 0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-}
+document.getElementById('workshopForm').addEventListener('submit', function(e) {
+    e.preventDefault();
 
-.container {
-    background-color: #fff;
-    padding: 30px;
-    border-radius: 5px;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-    text-align: center;
-    animation: fadeIn 1s ease-in-out;
-}
+    // Get form values
+    const fullName = document.getElementById('fullName').value;
+    const email = document.getElementById('email').value;
+    const phone = document.getElementById('phone').value;
+    const workshop = document.getElementById('workshop').value;
+    const payment = document.getElementById('payment').value;
+    const terms = document.getElementById('terms').checked;
 
-. title {
-    font-size: 36px;
-    font-weight: bold;
-    margin-bottom: 20px;
-}
-
-.description {
-    font-size: 18px;
-    margin-bottom: 20px;
-}
-
-@keyframes fadeIn {
-    0% {
-        opacity: 0;
+    // Basic validation
+    if (!fullName || !email || !phone || !workshop || !payment || !terms) {
+        alert('Please fill in all fields and agree to the terms and conditions.');
+        return;
     }
-    100% {
-        opacity: 1;
-    }
-}
+
+    // Successful submission
+    alert(`Thank you, ${fullName}! You have successfully registered for the ${workshop}. We will contact you via email: ${email} for further details.`);
+
+    // Reset form
+    document.getElementById('workshopForm').reset();
+});
