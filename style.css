@@ -1,0 +1,48 @@
+body {
+    font-family: 'Georgia', serif;
+    font-size:25px;
+	color:white;
+    background-color: #1b7a80;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+	background-color:#246f78;
+	align-items: center;
+    max-width: 1200px;
+    margin: 100px auto 0;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 123, 255, 0.8), 
+    0 0 20px rgba(0, 123, 255, 0.5), 
+    0 4px 30px rgba(0, 123, 255, 0.3);
+    text-align: center;
+    animation: fadeIn 1s ease-in-out;
+	position: relative;
+  
+}
+
+. title {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.description {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
